@@ -1,0 +1,35 @@
+<resources>
+    <string name="app_name">Cash Register</string>
+
+    <string name="cash_register">Cash Register</string>
+    <string name="selected_product_none">Selected Product: None</string>
+    <string name="quantity_zero">Quantity: 0</string>
+    <string name="total_zero">Total: $0.00</string>
+
+    <string name="zero">0</string>
+    <string name="one">1</string>
+    <string name="two">2</string>
+    <string name="three">3</string>
+    <string name="four">4</string>
+    <string name="five">5</string>
+    <string name="six">6</string>
+    <string name="seven">7</string>
+    <string name="eight">8</string>
+    <string name="nine">9</string>
+
+    <string name="buy">Buy</string>
+    <string name="manager">Manager</string>
+    <string name="manager_panel">Manager Panel</string>
+    <string name="history">History</string>
+    <string name="restock">Restock</string>
+    <string name="back">Back</string>
+
+    <string name="history_list">History List</string>
+    <string name="history_details">History Details</string>
+
+    <string name="restock_activity">Restock Activity</string>
+    <string name="current_quantity_dash">Current Quantity: -</string>
+    <string name="enter_quantity">Enter Quantity</string>
+    <string name="ok">OK</string>
+    <string name="cancel">Cancel</string>
+</resources>
